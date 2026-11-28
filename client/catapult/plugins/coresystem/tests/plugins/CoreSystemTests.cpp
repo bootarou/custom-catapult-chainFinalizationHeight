@@ -84,6 +84,7 @@ namespace catapult { namespace plugins {
 					"DeadlineValidator",
 					"NemesisSinkValidator",
 					"EligibleHarvesterValidator",
+					"ChainFinalizationValidator",
 					"BalanceDebitValidator",
 					"BalanceTransferValidator",
 					"ImportanceBlockValidator",

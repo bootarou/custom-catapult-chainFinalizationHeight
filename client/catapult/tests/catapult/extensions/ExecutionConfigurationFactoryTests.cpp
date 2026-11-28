@@ -65,6 +65,7 @@ namespace catapult { namespace extensions {
 			"DeadlineValidator",
 			"NemesisSinkValidator",
 			"EligibleHarvesterValidator",
+			"ChainFinalizationValidator",
 			"BalanceDebitValidator",
 			"BalanceTransferValidator",
 			"ImportanceBlockValidator",
